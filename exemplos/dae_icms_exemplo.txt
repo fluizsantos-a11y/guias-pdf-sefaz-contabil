@@ -1,0 +1,12 @@
+GOVERNO DO ESTADO - SECRETARIA DA FAZENDA
+DAE - DOCUMENTO DE ARRECADAÇÃO ESTADUAL
+Razão Social: COMERCIO EXEMPLO LTDA
+CNPJ: 12.345.678/0001-90   Inscrição Estadual: 123.456.789.110
+Código da Receita: 1112-0   ICMS NORMAL
+Período de Referência: 10/2026
+Data de Vencimento: 20/11/2026
+Nº do Documento: 2026.000123456
+Valor Principal (R$) 10.500,00
+Multa 210,00
+Juros 52,50
+Valor Total a Recolher R$ 10.762,50

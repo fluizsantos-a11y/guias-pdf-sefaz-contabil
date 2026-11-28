@@ -1,0 +1,11 @@
+GNRE - GUIA NACIONAL DE RECOLHIMENTO DE TRIBUTOS ESTADUAIS
+UF Favorecida: BA
+Código da Receita 100099
+CNPJ/CPF 12.345.678/0001-90
+Razão Social
+COMERCIO EXEMPLO LTDA
+Mês/Ano de Referência 10/2026
+Data de Vencimento 09/11/2026
+Nº Controle 1234567890123456
+Valor Principal 3.250,75
+Total a Recolher 3.250,75
